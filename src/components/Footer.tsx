@@ -20,7 +20,7 @@ export default function Footer() {
           <a href="#beneficios" className="hover:text-stone-200 transition-colors">
             Recursos
           </a>
-          <a href="#jornada" className="hover:text-stone-200 transition-colors">
+          <a href="#showcase" className="hover:text-stone-200 transition-colors">
             Do campo à venda
           </a>
           <a href="#duvidas" className="hover:text-stone-200 transition-colors">

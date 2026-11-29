@@ -5,9 +5,7 @@ import Dor from './components/Dor';
 import HomeOverview from './components/HomeOverview';
 import ComoFunciona from './components/ComoFunciona';
 import StickyProductShowcase from './components/StickyProductShowcase';
-import HarvestProgressLine from './components/HarvestProgressLine';
 import MockupWhatsAppDual from './components/MockupWhatsAppDual';
-import CampoConexao from './components/CampoConexao';
 import Beneficios from './components/Beneficios';
 import Simplicidade from './components/Simplicidade';
 import Oferta from './components/Oferta';
@@ -67,17 +65,8 @@ export default function App() {
             No Mobile: sequência vertical limpa com mockups proporcionais. */}
         <StickyProductShowcase />
 
-        {/* 06 — HARVEST PROGRESS LINE:
-            Continuidade visual direta da linha do showcase, resumindo a jornada
-            GASTEI → PRODUZI → VENDI → ACOMPANHEI com preenchimento em scroll,
-            fechando com o selo "Tudo organizado. Sem complicação." e a ponte para o WhatsApp. */}
-        <HarvestProgressLine />
-
         {/* 07 — OFERTA / WHATSAPP: Demonstração com 2 celulares */}
         <MockupWhatsAppDual />
-
-        {/* 08 — CONEXÃO DO CAMPO AO APP: Fotografia rural + Smartphone em 1º plano */}
-        <CampoConexao />
 
         {/* 09 — BENEFÍCIOS: Grade dos recursos do app (+ Vendi / - Gastei / WhatsApp...) */}
         <Beneficios />
