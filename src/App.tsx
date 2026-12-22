@@ -20,6 +20,7 @@ export default function App() {
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
 
   const handleOpenCheckout = () => {
+    try { const w = window as any; if (window.location.hostname === 'minha-safra.vercel.app' && typeof w.fbq === 'function') w.fbq('track', 'InitiateCheckout', { content_name: 'Minha Safra', value: 37.90, currency: 'BRL' }); } catch {}
     try {
       const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
       const isMobileOrInApp =
