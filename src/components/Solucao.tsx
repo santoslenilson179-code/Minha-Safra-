@@ -8,7 +8,7 @@ export default function Solucao() {
     {
       emoji: '📦',
       label: 'Produzi',
-      detail: 'Colheita e estoque colhido',
+      detail: 'Colheita registrada',
     },
     {
       emoji: '💰',

@@ -30,7 +30,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <p className="text-xs text-stone-500 text-center md:text-right">
-          © {new Date().getFullYear()} Minha Safra. Feito para o produtor rural.
+          © {new Date().getFullYear()} Minha Safra. Suporte pelo WhatsApp (77) 98153-9584.
         </p>
       </div>
     </footer>

@@ -22,7 +22,7 @@ export default function ComoFunciona() {
     {
       number: '03',
       action: 'ENTENDA',
-      description: 'Acompanhe o lucro real apurado e compartilhe no WhatsApp.',
+      description: 'Acompanhe o resultado: vendas menos gastos registrados e compartilhe no WhatsApp.',
       accent: '#34d399', // Verde Esmeralda
     },
   ];

@@ -239,7 +239,7 @@ export default function MockupWhatsAppDual() {
         {/* 3 Diferenciais objetivos do WhatsApp abaixo */}
         <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-4xl mx-auto">
           <div className="bg-[#14251C]/90 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-emerald-900/60 shadow-md text-center">
-            <h4 className="text-base font-extrabold text-white mb-1.5">Sem Erro de Conta</h4>
+            <h4 className="text-base font-extrabold text-white mb-1.5">Conta conferida pelo aplicativo</h4>
             <p className="text-sm text-stone-200 leading-relaxed font-medium">
               O valor total e a quantidade são somados pelo aplicativo antes de enviar.
             </p>
