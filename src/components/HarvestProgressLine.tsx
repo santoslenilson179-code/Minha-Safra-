@@ -75,7 +75,7 @@ const HARVEST_STAGES: ProgressStep[] = [
     id: 'comercializacao',
     stage: 'ETAPA 04',
     timeframe: 'Fechamento Real',
-    title: 'Vendas & Lucro Real',
+    title: 'Vendas & Resultado',
     actionSummary: 'Total vendido menos total gasto. Seu resultado sem mistério.',
     icon: CheckCircle2,
     badge: 'Resultado Limpo',

@@ -15,8 +15,8 @@ export default function Oferta({ onOpenCheckout }: OfertaProps) {
     'Registre sua produção',
     'Registre suas vendas',
     'Acompanhe seus números',
-    'Organize clientes',
-    'Facilite contatos pelo WhatsApp',
+    'Veja o resultado das vendas menos os gastos registrados',
+    'Prepare resumos e ofertas para enviar pelo WhatsApp',
   ];
 
   return (
@@ -138,7 +138,7 @@ export default function Oferta({ onOpenCheckout }: OfertaProps) {
           </button>
 
           <p className="text-xs sm:text-sm text-stone-200 font-medium mt-6">
-            Acesso vitalício. Sem mensalidades ou renovações.
+            Acesso vitalício liberado para o e-mail usado na compra. Sem mensalidade. É preciso internet para entrar e carregar seus dados.
           </p>
         </div>
       </div>

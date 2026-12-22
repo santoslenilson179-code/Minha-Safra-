@@ -295,7 +295,7 @@ function ScreenVendas() {
           </label>
           <div className="p-2 bg-[#172d21] rounded-xl border border-[#d4af37] text-white font-bold text-xs flex items-center justify-between">
             <span>Manga Palmer</span>
-            <span className="text-[10px] text-stone-300 font-normal">Estoque: 200 cx</span>
+            <span className="text-[10px] text-stone-300 font-normal">Colheita: 200 cx</span>
           </div>
         </div>
 

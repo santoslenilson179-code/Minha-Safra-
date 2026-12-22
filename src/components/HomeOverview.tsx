@@ -88,7 +88,7 @@ export default function HomeOverview() {
           {/* Spotlight sutil verde esmeralda no fundo do celular */}
           <div className="phone-soft-spotlight-forest" />
 
-          <PhoneFrame variant="dark" badge="Tela Real do Minha Safra">
+          <PhoneFrame variant="dark" badge="Exemplo demonstrativo">
             <div className="flex-1 flex flex-col justify-between text-left text-white select-none">
               {/* Top Header do App */}
               <div className="pt-1 pb-3 flex items-center justify-between gap-2 border-b border-white/10">

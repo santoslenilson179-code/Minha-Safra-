@@ -31,10 +31,7 @@ export default function App() {
         return;
       }
 
-      const newTab = window.open(CAKTO_CHECKOUT_URL, '_blank', 'noopener,noreferrer');
-      if (!newTab || newTab.closed || typeof newTab.closed === 'undefined') {
-        window.location.assign(CAKTO_CHECKOUT_URL);
-      }
+      window.location.assign(CAKTO_CHECKOUT_URL);
     } catch {
       window.location.assign(CAKTO_CHECKOUT_URL);
     }

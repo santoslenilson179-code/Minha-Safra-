@@ -26,8 +26,24 @@ export default function Faq() {
       a: 'Com base nos gastos e vendas que você registra.',
     },
     {
+      q: 'Como recebo o acesso depois de pagar?',
+      a: 'Use no aplicativo o mesmo e-mail informado na compra. A liberação é feita para esse e-mail e você entra com Google ou e-mail e senha.',
+    },
+    {
+      q: 'Funciona no Android e no iPhone?',
+      a: 'Sim. É um aplicativo web, aberto pelo navegador do celular, sem baixar da loja. Você pode adicionar o atalho à tela inicial.',
+    },
+    {
+      q: 'Preciso de internet?',
+      a: 'Sim, para entrar e carregar ou salvar seus dados na nuvem. Se ficar sem sinal, reconecte para continuar.',
+    },
+    {
+      q: 'Meus dados ficam onde?',
+      a: 'Na sua conta na nuvem, separados por usuário. Registros antigos salvos no aparelho podem ser importados com sua confirmação.',
+    },
+    {
       q: 'Quanto custa?',
-      a: 'R$ 37,90 em pagamento único.',
+      a: 'R$ 37,90 em pagamento único, com acesso vitalício e sem mensalidade. Confira o total final no checkout antes de pagar.',
     },
   ];
 

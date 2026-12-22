@@ -172,7 +172,7 @@ export default function Hero() {
 
           {/* Descrição */}
           <p className="text-base sm:text-lg text-stone-100 max-w-2xl leading-relaxed pt-1 pb-4 drop-shadow-sm font-medium">
-            Anote seus gastos, produção e vendas pelo celular e acompanhe seus números de forma simples.
+            Anote gastos, colheita e vendas pelo celular. Acesso vitalício por R$ 37,90, pagamento único, com login pelo e-mail da compra.
           </p>
 
           {/* CTA Principal */}
