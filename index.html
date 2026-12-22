@@ -30,12 +30,8 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1461825338773094');
-    fbq('track', 'PageView');
+    if (window.location.hostname === 'minha-safra.vercel.app') { fbq('init', '1461825338773094'); fbq('track', 'PageView'); fbq('track', 'ViewContent', {content_name:'Minha Safra', content_type:'product', value:37.90, currency:'BRL'}); }
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1461825338773094&ev=PageView&noscript=1"
-    /></noscript>
     <!-- End Meta Pixel Code -->
   </head>
   <body class="bg-[#14251C] text-stone-900 font-sans antialiased selection:bg-emerald-200 selection:text-emerald-950">
