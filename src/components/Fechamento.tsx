@@ -76,7 +76,7 @@ export default function Fechamento({ onOpenCheckout }: FechamentoProps) {
           </div>
 
           <p className="text-xs sm:text-sm text-stone-300 font-medium mb-4">
-            Acesso imediato e vitalício.
+            Acesso vitalício após a confirmação e liberação do pagamento.
           </p>
 
           <button
