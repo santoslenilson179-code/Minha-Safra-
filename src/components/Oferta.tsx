@@ -137,6 +137,17 @@ export default function Oferta({ onOpenCheckout }: OfertaProps) {
             QUERO ORGANIZAR MINHA SAFRA
           </button>
 
+          <div className="mt-5">
+            <a
+              href="https://wa.me/5577981539584?text=Ol%C3%A1%2C%20vi%20o%20Minha%20Safra%20e%20quero%20tirar%20uma%20d%C3%BAvida%20antes%20de%20comprar."
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex text-base font-bold text-emerald-200 underline decoration-emerald-300/70 underline-offset-4 hover:text-white"
+            >
+              Dúvida antes de comprar? Chamar no WhatsApp
+            </a>
+          </div>
+
           <p className="text-xs sm:text-sm text-stone-200 font-medium mt-6">
             Acesso vitalício liberado para o e-mail usado na compra. Sem mensalidade. É preciso internet para entrar e carregar seus dados.
           </p>
