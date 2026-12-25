@@ -17,11 +17,8 @@ export default function Footer() {
           <a href="#como-funciona" className="hover:text-stone-200 transition-colors">
             Como funciona
           </a>
-          <a href="#beneficios" className="hover:text-stone-200 transition-colors">
-            Recursos
-          </a>
-          <a href="#showcase" className="hover:text-stone-200 transition-colors">
-            Do campo à venda
+          <a href="#oferta" className="hover:text-stone-200 transition-colors">
+            Oferta
           </a>
           <a href="#duvidas" className="hover:text-stone-200 transition-colors">
             Dúvidas
