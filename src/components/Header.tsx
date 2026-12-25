@@ -27,11 +27,8 @@ export default function Header({ onOpenCheckout }: HeaderProps) {
           <a href="#como-funciona" className="hover:text-white transition-colors">
             Como funciona
           </a>
-          <a href="#beneficios" className="hover:text-white transition-colors">
-            Recursos
-          </a>
-          <a href="#showcase" className="hover:text-white transition-colors">
-            Do campo à venda
+          <a href="#oferta" className="hover:text-white transition-colors">
+            Oferta
           </a>
           <a href="#duvidas" className="hover:text-white transition-colors">
             Dúvidas
@@ -69,18 +66,11 @@ export default function Header({ onOpenCheckout }: HeaderProps) {
               Como funciona
             </a>
             <a 
-              href="#beneficios" 
+              href="#oferta" 
               onClick={() => setMobileMenuOpen(false)}
               className="py-1 hover:text-emerald-400"
             >
-              Recursos
-            </a>
-            <a 
-              href="#showcase" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="py-1 hover:text-emerald-400"
-            >
-              Do campo à venda
+              Oferta
             </a>
             <a 
               href="#duvidas" 
