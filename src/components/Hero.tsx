@@ -44,7 +44,7 @@ export default function Hero({ onOpenCheckout }: HeroProps) {
   }, []);
 
   const handleScrollToNext = () => {
-    const el = document.getElementById('dor');
+    const el = document.getElementById('demonstracao');
     if (el) {
       el.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
     }
