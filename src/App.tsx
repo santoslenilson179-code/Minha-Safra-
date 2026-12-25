@@ -1,13 +1,8 @@
 import { useState } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
-import Dor from './components/Dor';
 import HomeOverview from './components/HomeOverview';
 import ComoFunciona from './components/ComoFunciona';
-import StickyProductShowcase from './components/StickyProductShowcase';
-import MockupWhatsAppDual from './components/MockupWhatsAppDual';
-import Beneficios from './components/Beneficios';
-import Simplicidade from './components/Simplicidade';
 import Oferta from './components/Oferta';
 import Faq from './components/Faq';
 import Fechamento from './components/Fechamento';
@@ -47,38 +42,19 @@ export default function App() {
         {/* 01 — HERO: Dor + solução + fotografia do trator e plantação */}
         <Hero onOpenCheckout={handleOpenCheckout} />
 
-        {/* 02 — PROBLEMA: Informações espalhadas no dia a dia */}
-        <Dor />
-
-        {/* 03 — APRESENTAÇÃO: Grande mockup da Home real */}
+        {/* 02 — DEMONSTRAÇÃO CURTA: mockup da Home real */}
         <HomeOverview />
 
-        {/* 04 — COMO FUNCIONA: 3 passos objetivos */}
+        {/* 03 — COMO FUNCIONA: 3 passos objetivos */}
         <ComoFunciona />
 
-        {/* 05 — STICKY PRODUCT SHOWCASE:
-            No Desktop: celular sticky à esquerda (top: 100px) trocando suavemente
-            as 4 telas reais (Gastos, Produção, Vendas, Resultado) conforme o visitante
-            rola os passos 01, 02, 03, 04 à direita.
-            No Mobile: sequência vertical limpa com mockups proporcionais. */}
-        <StickyProductShowcase />
-
-        {/* 07 — OFERTA / WHATSAPP: Demonstração com 2 celulares */}
-        <MockupWhatsAppDual />
-
-        {/* 09 — BENEFÍCIOS: Grade dos recursos do app (+ Vendi / - Gastei / WhatsApp...) */}
-        <Beneficios />
-
-        {/* 10 — SIMPLICIDADE: Letras grandes + botões fáceis + celular */}
-        <Simplicidade />
-
-        {/* 11 — OFERTA COMERCIAL: R$ 37,90 pagamento único */}
+        {/* 04 — OFERTA COMERCIAL: R$ 37,90 pagamento único */}
         <Oferta onOpenCheckout={handleOpenCheckout} />
 
-        {/* 12 — FAQ: Dúvidas principais */}
+        {/* 05 — FAQ: Dúvidas principais */}
         <Faq />
 
-        {/* 13 — CTA FINAL: Fotografia rural entardecer + CTA */}
+        {/* 06 — CTA FINAL: Fotografia rural entardecer + CTA */}
         <Fechamento onOpenCheckout={handleOpenCheckout} />
       </main>
 
