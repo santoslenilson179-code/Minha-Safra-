@@ -45,7 +45,7 @@ export default function App() {
 
       <main className="flex-1">
         {/* 01 — HERO: Dor + solução + fotografia do trator e plantação */}
-        <Hero />
+        <Hero onOpenCheckout={handleOpenCheckout} />
 
         {/* 02 — PROBLEMA: Informações espalhadas no dia a dia */}
         <Dor />

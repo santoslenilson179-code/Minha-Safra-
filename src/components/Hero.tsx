@@ -4,7 +4,11 @@ import coffeeMistyMountainsImg from '../assets/images/coffee_mountain_mist_berri
 import { OrganicGrainTexture, HarvestAccentLine, OrganicTerrainDivider } from './RuralAccents';
 import { prefersReducedMotion } from '../hooks/useScrollReveal';
 
-export default function Hero() {
+interface HeroProps {
+  onOpenCheckout: () => void;
+}
+
+export default function Hero({ onOpenCheckout }: HeroProps) {
   const [scrollY, setScrollY] = useState(0);
   const [isMobile, setIsMobile] = useState(false);
 
@@ -175,15 +179,36 @@ export default function Hero() {
             Anote gastos, colheita e vendas pelo celular. Acesso vitalício por R$ 37,90, pagamento único, com login pelo e-mail da compra.
           </p>
 
-          {/* CTA Principal */}
-          <div className="pt-1 sm:pt-2 w-full sm:w-auto">
-            <button
-              onClick={handleScrollToNext}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 min-h-[52px] text-base sm:text-lg font-bold text-emerald-950 bg-emerald-400 hover:bg-emerald-300 rounded-xl transition-all shadow-lg shadow-emerald-950/40 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+          {/* Ações principais: compra, demonstração e dúvida */}
+          <div className="pt-1 sm:pt-2 w-full max-w-xl">
+            <div className="flex flex-col sm:flex-row gap-3 w-full">
+              <button
+                type="button"
+                onClick={onOpenCheckout}
+                className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 min-h-[52px] text-base sm:text-lg font-bold text-white bg-[#C86F42] hover:bg-[#b56035] rounded-xl transition-all shadow-lg shadow-stone-950/40 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+              >
+                QUERO ACESSAR POR R$ 37,90
+              </button>
+              <button
+                type="button"
+                onClick={handleScrollToNext}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 min-h-[52px] text-base sm:text-lg font-bold text-white bg-white/10 hover:bg-white/20 border border-emerald-300/50 rounded-xl transition-all backdrop-blur-sm cursor-pointer"
+              >
+                <span>VER COMO FUNCIONA</span>
+                <ArrowDown className="w-5 h-5 text-emerald-200" />
+              </button>
+            </div>
+            <p className="mt-4 text-sm sm:text-base text-stone-100 font-medium leading-relaxed">
+              Pagamento único, sem mensalidade. Acesso vitalício liberado para o e-mail usado na compra, após a confirmação do pagamento.
+            </p>
+            <a
+              href="https://wa.me/5577981539584?text=Ol%C3%A1%2C%20vi%20o%20Minha%20Safra%20e%20quero%20tirar%20uma%20d%C3%BAvida%20antes%20de%20comprar."
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex mt-3 text-base font-bold text-emerald-200 underline decoration-emerald-300/70 underline-offset-4 hover:text-white"
             >
-              <span>VER COMO FUNCIONA</span>
-              <ArrowDown className="w-5 h-5 text-emerald-950/90" />
-            </button>
+              Dúvida antes de comprar? Chamar no WhatsApp
+            </a>
           </div>
         </div>
       </div>
